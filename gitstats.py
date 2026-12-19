@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""gitstats — summarize a local git repository's history.
+"""gitstats, summarize a local git repository's history.
 
 Commits per author, commits per month, first/last commit dates. Reads the
-repo with `git log` subprocess — no network, no extra dependencies.
+repo with `git log` subprocess, no network, no extra dependencies.
 
 Usage:
     python gitstats.py [repo-path]
